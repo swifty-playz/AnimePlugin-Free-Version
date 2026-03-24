@@ -1,0 +1,18 @@
+level:
+  start: 1
+  xp-per-level: 100
+
+energy:
+  max: 1000
+
+items:
+  meditator:
+    noob: 1
+    normal: 5
+    advanced: 10
+    pro: 15
+
+messages:
+  no-energy: "&cNot enough energy!"
+  energy-full: "&aYour energy is full!"
+  reloaded: "&aConfig reloaded!"

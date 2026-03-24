@@ -1,0 +1,8 @@
+name: AnimeCharacterPlugin
+version: 1.0
+main: org.example.Main
+api-version: 1.20
+commands:
+  animeplugin:
+    description: Used to check aspects of the plugin
+    usage: /animeplugin <give | help | items | reload | choose | limit_break | character_clear | level_up | restart>
